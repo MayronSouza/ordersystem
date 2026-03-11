@@ -7,8 +7,9 @@ public class OrderService {
 
     private OrderRepository repository = new OrderRepository();
 
-    public Order createOrder(String product) {
-        Order order = new Order(product);
+    public Order createOrder(Order order) {
+
+        order.setId(null);
 
         repository.save(order);
 

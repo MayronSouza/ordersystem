@@ -6,7 +6,9 @@ public class Order {
     private String product;
     private String status;
 
-    public Order() {}
+    public Order() {
+        this.status = "CREATED";
+    }
 
     public Order(String product) {
         this.product = product;
@@ -25,7 +27,15 @@ public class Order {
         return this.product;
     }
 
+    public void setProduct(String product) {
+        this.product = product;
+    }
+
     public String getStatus() {
         return this.status;
+    }
+
+    public void setStatus(String status) {
+        this.product = status;
     }
 }
